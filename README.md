@@ -1,2 +1,9 @@
-# stl-fixer-downloads
-STL Fixeri valmis rakendused ning Maci ja Windowsi piltjuhendid.
+# STL Fixer
+
+Vali oma arvutile sobiv STL Fixer. Windowsis paki ZIP lahti ja ava **STL Fixer.exe**. Macis ava DMG ning lohista **STL Fixer** kausta **Applications**.
+
+| Arvuti | Rakendus | Piltjuhend |
+|---|---|---|
+| Windows 10/11, Intel või AMD (x64) | [Laadi ZIP alla](https://github.com/Goldstick3D/stl-fixer-downloads/releases/download/v2.0.0/STL-Fixer-Windows-x64.zip) | [Windowsi juhend (PNG)](https://github.com/Goldstick3D/stl-fixer-downloads/releases/download/v2.0.0/STL-Fixer-Avamisjuhend-Windows.png) |
+| Mac, Apple’i M-seeria, macOS 15+ | [Laadi Apple Siliconi DMG alla](https://github.com/Goldstick3D/stl-fixer-downloads/releases/download/v2.0.0/STL-Fixer-Mac-Apple-Silicon.dmg) | [Maci juhend (PNG)](https://github.com/Goldstick3D/stl-fixer-downloads/releases/download/v2.0.0/STL-Fixer-Avamisjuhend-Mac.png) |
+| Mac, Intel, macOS 15+ | [Laadi Inteli DMG alla](https://github.com/Goldstick3D/stl-fixer-downloads/releases/download/v2.0.0/STL-Fixer-Mac-Intel.dmg) | [Maci juhend (PNG)](https://github.com/Goldstick3D/stl-fixer-downloads/releases/download/v2.0.0/STL-Fixer-Avamisjuhend-Mac.png) |
